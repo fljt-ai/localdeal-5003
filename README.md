@@ -151,7 +151,14 @@ See [contributing](CONTRIBUTING.md), the [group contribution record](docs/CONTRI
 
 Group members can read public code without an invitation. For direct write access, the owner can invite their GitHub accounts through **Settings → Collaborators → Add people**. Verify that the final version and video are accessible to the instructor before submission. See GitHub's [collaborator invitation guide](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository).
 
-The final course delivery still needs the confirmed 4–8 group members and undergraduate majors, actual contributions, verified teacher access to the [repository](https://github.com/fljt-ai/localdeal-5003), a 5–8 minute demonstration video and the final `XXXX-report.pdf`. This README is the runnable-code guide, not the final course report. Codex assistance is recorded in the contribution document for the group to review and disclose according to course rules.
+**DSC5003 Track 1 final deliverables (December 6, 2026):**
+
+- [Source code and README](https://github.com/fljt-ai/localdeal-5003) (public; includes database schema, backend, frontend, tests and evaluation).
+- [Demonstration video — 7 min 34 sec (Google Drive)](https://drive.google.com/file/d/1AhjHA-QAynZ_A9GHgSM4RuOE_eB-Bt5J/view?usp=sharing). Playback was verified without signing in on December 6.
+- `LocalDeal-report.pdf` is prepared for submission through the course portal. It contains all four members' names, student IDs, undergraduate majors, contributions and both delivery links. Student IDs are kept in the course report rather than published in this repository.
+- [Group contribution and tool-use record](docs/CONTRIBUTIONS.md); [Project checks #35](https://github.com/fljt-ai/localdeal-5003/actions/runs/46007032806) passed all six jobs for application commit `a6d100c`.
+
+This README is the runnable-code guide, not the course report. Codex assistance and external resource credits are recorded in the linked documentation. A fresh checkout contains no running database; the first `--smart-demo` startup generates the initial demonstration data. To repeat the demo without deleting prior records, select an unused path, for example `--db database/recording-fresh.db`.
 
 ## Credits and scope
 

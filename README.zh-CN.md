@@ -2,7 +2,7 @@
 
 [English project overview](README.md)
 
-GitHub 仓库 [fljt-ai/localdeal-5003](https://github.com/fljt-ai/localdeal-5003) 已于 2026-11-26 改为公开。11 月升级版增加推荐、聚餐匹配、经营分析、事务并发评价及中英文界面，见 [智能功能设计](docs/SMART-FEATURES.md)。协作见 [组员修改说明](CONTRIBUTING.md)，成员姓名及真实贡献待填写到 [贡献记录](docs/CONTRIBUTIONS.md)。
+GitHub 仓库 [fljt-ai/localdeal-5003](https://github.com/fljt-ai/localdeal-5003) 已于 2026-11-26 改为公开。11 月升级版增加推荐、聚餐匹配、经营分析、事务并发评价及中英文界面，见 [智能功能设计](docs/SMART-FEATURES.md)。协作见 [组员修改说明](CONTRIBUTING.md)，四位成员的分工及工具使用说明见 [贡献记录](docs/CONTRIBUTIONS.md)。
 
 公开仓库可以直接读取或下载。组员需要直接修改时，仓库所有者可在 **Settings → Collaborators → Add people** 邀请其 GitHub 账号。提交前核对老师可访问最终版本。步骤见 [GitHub 邀请说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository)。
 
@@ -121,4 +121,13 @@ node frontend/tests/app-state.test.js
 
 这是运行在本机回环地址的课程演示，已实现最小密码认证、服务端会话和门店权限检查，尚未实现邮箱验证、密码找回、真实支付及公开部署。Python 官方说明 `http.server` 不适合生产环境；本项目不把该服务器作为线上部署方案。[Python HTTP server 文档](https://docs.python.org/3/library/http.server.html)
 
-源码、结构说明和演示指南可用作分析参考。此次架构升级实测推荐、聚餐账号隔离、经营分析、库存增加与减少以及 Swagger 接口查询。远程检查结果以 GitHub Actions 对应提交为准；演示视频、成员实际贡献与最终课程报告仍待完成。
+源码、结构说明和演示指南可用作分析参考。此次架构升级实测推荐、聚餐账号隔离、经营分析、库存增加与减少以及 Swagger 接口查询。
+
+## 最终课程交付（2026-12-06）
+
+- [公开源码仓库](https://github.com/fljt-ai/localdeal-5003)：无需登录即可浏览、下载；应用提交 `a6d100c` 的 [Project checks #35](https://github.com/fljt-ai/localdeal-5003/actions/runs/46007032806) 六项任务全部通过。
+- [演示视频（Google Drive，7 分 34 秒）](https://drive.google.com/file/d/1AhjHA-QAynZ_A9GHgSM4RuOE_eB-Bt5J/view?usp=sharing)：2026-12-06 已验证未登录可播放。
+- `LocalDeal-report.pdf` 已完成，供课程平台提交；报告包含四位成员姓名、学号、本科专业、分工与两个交付链接。学号仅保留在课程报告，不公开至源码仓库。
+- [成员贡献与工具使用记录](docs/CONTRIBUTIONS.md)，以及外部素材引用说明。
+
+新下载的源码不含运行中的数据库，首次使用 `--smart-demo` 启动会初始化丰富演示数据。若需重新演示，可指定尚未存在的文件名（例如追加 `--db database/recording-fresh.db`），无需删除之前的数据库。

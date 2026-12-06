@@ -51,7 +51,7 @@ cd localdeal-5003
 
 最终 `XXXX-report.pdf` 的交付链接部分需要包含：
 
-- 实际 GitHub 仓库链接：[fljt-ai/localdeal-5003](https://github.com/fljt-ai/localdeal-5003)，源码已上传，提交前仍需配置并验证老师访问。
-- 已录制的 5–8 分钟演示视频链接，并确认老师能够播放。
+- 实际 GitHub 仓库链接：[fljt-ai/localdeal-5003](https://github.com/fljt-ai/localdeal-5003)，源码已上传，并已验证匿名访问和下载。
+- [已完成的演示视频（Google Drive，7 分 34 秒）](https://drive.google.com/file/d/1AhjHA-QAynZ_A9GHgSM4RuOE_eB-Bt5J/view?usp=sharing)，已验证未登录可播放。
 
-报告还需要真实的组员姓名、本科专业及贡献记录，见 [贡献记录模板](CONTRIBUTIONS.md)。源码上传与首次自动检查已完成；老师访问、视频链接及最终报告仍待完成。
+最终 `LocalDeal-report.pdf` 已准备好供课程平台提交，包括四位组员姓名、学号、本科专业、分工和上述链接；相关 [贡献及工具使用记录](CONTRIBUTIONS.md) 见仓库。应用提交 `a6d100c` 的 [Project checks #35](https://github.com/fljt-ai/localdeal-5003/actions/runs/46007032806) 六项任务均通过。评阅期间保持源码仓库与视频分享链接可访问。
